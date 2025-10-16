@@ -9,7 +9,7 @@ local Settings = {
 		Enabled = true; -- Whether or not the reach is enabled or not
 		Distance = 3.5; -- Distance around the tools handle
 
-		LimbSelection = {["Left Arm"] = true, ["Left Leg"] = true, ["Right Arm"] = true, ["Right Leg"] = true, ["Torso"] = true, ["Head"] = true}; -- Limbs that will be brung to your sword.
+		LimbSelection = {["Left Arm"] = true, ["Left Leg"] = true, ["Right Arm"] = false, ["Right Leg"] = true, ["Torso"] = true, ["Head"] = true}; -- Limbs that will be brung to your sword.
 
 		HitRate = 0.09; -- Rate at which the limbs will be hit.
 		LungeOnly = true; -- Whether or not the reach will be active only on lunge
